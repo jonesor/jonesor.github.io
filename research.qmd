@@ -46,6 +46,10 @@ Current funded work includes a DFF-supported study of drivers of individual vari
 
 Selected publications:
 
+- Jones & Simmonds (in press). When does sampling uncertainty matter in matrix population models? Evidence from published projection matrices. *Methods in Ecology & Evolution*. [Preprint](https://doi.org/10.32942/X21H37)
+  Examines how uncertainty from finite samples affects inference from published projection matrices. The effects depend strongly on the trait: small for population growth rate, but substantial for traits describing mortality trajectories.
+- Søgaard et al. (2026). Do harbour porpoise mortality records reflect living population structure? A matrix population model diagnostic. *Ecology and Evolution*, 16, e74607. [DOI](https://doi.org/10.1002/ece3.74607)
+  Compared age-class compositions in mortality records with matrix-model expectations. Juveniles were markedly over-represented in strandings, so such records should not be assumed to represent living populations.
 - Jones et al. (2026). Eukaryote life histories. *Annual Review of Ecology, Evolution, and Systematics*, 57, 459-482. [DOI](https://doi.org/10.1146/annurev-ecolsys-102723-045921) (open access)  
   Reviews how unavoidable trade-offs in allocating limited energy and time to survival, growth, and reproduction have produced diverse life-history strategies across eukaryotes, tracing the development of life history theory and bringing together micro- and macroevolutionary perspectives.
 - Jones et al. (2026). Social organisation predicts lifespan in mammals. *Ecology and Evolution*, 16, e73587. [DOI](https://doi.org/10.1002/ece3.73587)  
@@ -68,7 +72,7 @@ Selected publications:
   Revealed that plant life-history diversity is organised along two orthogonal axes, the fast-slow continuum and a reproductive strategy axis, providing a unifying framework for comparative plant demography.
 - Healy et al. (2019). Animal life history is shaped by the pace of life and the distribution of age-specific mortality and reproduction. *Nature Ecology & Evolution*, 3, 1217-1224. [DOI](https://doi.org/10.1038/s41559-019-0938-7)  
   Showed that the pace-of-life framework alone is insufficient to explain life-history diversity, identifying age-specific mortality patterns as a key additional axis structuring animal life histories.
-- Stott et al. (2024). Life histories not just fast or slow. *Trends in Ecology & Evolution*, 39, 830-840. [DOI](https://doi.org/10.1016/j.tree.2024.06.001)  
+- Stott et al. (2024). Life histories are not just fast or slow. *Trends in Ecology & Evolution*, 39, 830-840. [DOI](https://doi.org/10.1016/j.tree.2024.06.001)  
   A synthesis challenging the sufficiency of the fast-slow continuum and arguing for a more multidimensional understanding of life-history structure across taxa.
 - Jones et al. (2022). Rcompadre and Rage: two R packages to facilitate the use of the COMPADRE and COMADRE databases. *Methods in Ecology & Evolution*, 13, 770-781. [DOI](https://doi.org/10.1111/2041-210X.13792)  
   Described R infrastructure underpinning open demographic analysis, making COMPADRE and COMADRE accessible through reproducible, documented workflows.
