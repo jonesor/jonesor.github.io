@@ -12,6 +12,8 @@ website:
         href: index.qmd
       - text: Research
         href: research.qmd
+      - text: Media
+        href: media.qmd
       - text: Data & Tools
         href: data-tools.qmd
       - text: Students & Collaboration
