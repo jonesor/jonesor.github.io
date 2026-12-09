@@ -1,0 +1,453 @@
+---
+title: "Media coverage"
+date-modified: last-modified
+---
+
+My research has been covered in the press, on radio and television, and on science blogs since 2010. This page lists 194 items from 147 outlets in 21 countries and 10 languages, grouped by the study they cover. Where I was interviewed or quoted, the entry says so.
+
+## Highlights
+
+- **Ageing across the tree of life** (*Nature*, 2014) was covered by the *Financial Times*, *Der Spiegel*, *Die Zeit*, *Süddeutsche Zeitung*, *Scientific American*, *National Geographic*, NBC News and the *Nature* podcast.
+- **The world's oldest European hedgehog** (*Animals*, 2023) reached *The Guardian*, *Smithsonian Magazine*, Euronews and outlets from Colombia to Malaysia.
+- **COMPADRE**, the open plant demography database, was launched with coverage on DR, TV 2 Fyn, Phys.org and the *Irish Examiner* (2014).
+- **Zoo conservation** research (2013) featured in *Jyllands-Posten*, *Politiken* and TV 2 Fyn.
+- Interviews and features on DR (*Vores Vejr*), in *Kristeligt Dagblad*, *Focus* (Italy) and a USA Today fact check.
+
+## Coverage by study
+
+### Diversity of ageing across the tree of life (Nature, 2014)
+
+[Read the paper](https://doi.org/10.1038/nature12789)
+
+- 13 Jul 2016 · **Science News**: [Organisms age in myriad ways — and some might not even bother](https://www.sciencenews.org/article/organisms-age-myriad-ways-and-some-might-not-even-bother)
+- 12 Nov 2014 · **Videnskab.dk**: [Stem på Årets Danske Forskningsresultat 2014 (nomination)](https://videnskab.dk/videnskabdk/stem-pa-arets-danske-forskningsresultat-2014)
+- 28 Feb 2014 · **Faculty of 1000**: [Article recommendation: Diversity of ageing across the tree of life](https://dx.doi.org/10.3410/f.718201299.793491436)
+- 25 Feb 2014 · **Deccan Herald**: [Age does not matter?](http://www.deccanherald.com/content/388178/age-does-not-matter.html)
+- 21 Feb 2014 · **Mannheimer Morgen**: [Sterberisiko muss nicht mit dem Alter steigen](http://www.morgenweb.de/nachrichten/wissenschaft/sterberisiko-muss-nicht-mit-dem-alter-steigen-1.1411342)
+- 2014 · **The Conversation**: [Why do humans deteriorate with age? It's a biological puzzle](http://bit.ly/1jIUEEO) *(article by me)*
+- 29 Dec 2013 · **Nature Middle East**: [The quest for immortality: Can science make it happen?](http://www.nature.com/nmiddleeast/2013/131229/full/nmiddleeast.2013.256.html)
+- 22 Dec 2013 · **ABC News**: [Scientists Search for Ways to Beat the Aging Process](http://abcnews.go.com/Technology/aging-species/story)
+- 13 Dec 2013 · **ScienceNordic**: [Ageing: Theory needs to be revised](http://sciencenordic.com/ageing-theory-needs-be-revised)
+- 12 Dec 2013 · **Nature Podcast**: [Growing Old Gracefully (podcast segment)](http://www.nature.com/nature/podcast/index-2013-12-12.html)
+- 12 Dec 2013 · **Die Zeit**: [Wann die Stunde schlägt](http://www.zeit.de/2013/51/altern-mensch-tiere-pflanzen-vergleich)
+- 10 Dec 2013 · **Daily Mail**: [Want to live forever? You can, but you'll need to come back as a freshwater polyp](http://www.dailymail.co.uk/sciencetech/article-2521210/Freshwater-polyp-described-effectively-immortal-scientists.html)
+- 10 Dec 2013 · **Ekstra Bladet**: [Overraskede forskere: Dyr bliver yngre med alderen](http://ekstrabladet.dk/nyheder/videnskab_og_teknik/article2170065.ece)
+- 10 Dec 2013 · **IFLScience**: [Aging is not universal across all organisms](http://www.iflscience.com/health-and-medicine/aging-not-universal-across-all-organisms)
+- 9 Dec 2013 · **HuffPost**: [Survey Of Aging Organisms Shows Not All Species Decline With Age](http://www.huffingtonpost.com/2013/12/09/aging-species-age-evolutionary-theory_n_4411876.html)
+- 9 Dec 2013 · **Financial Times**: [Ageing process differs vastly among animal species, study shows](http://www.ft.com/cms/s/0/6a511978-60f4-11e3-b7f1-00144feabdc0.html)
+- 9 Dec 2013 · **Die Welt**: [Nur wenige Lebewesen altern wie der Mensch](http://www.welt.de/wissenschaft/article122728722/Nur-wenige-Lebewesen-altern-wie-der-Mensch.html)
+- 9 Dec 2013 · **Scientific American**: [Strategies for Aging Vary Widely across 46 Species, with Some Scarcely Deteriorating](http://www.scientificamerican.com/article/strategies-for-aging-vary/)
+- 9 Dec 2013 · **Süddeutsche Zeitung**: [Das bizarre Altern des Alpenseglers](http://www.sueddeutsche.de/wissen/demografie-forschung-das-bizarre-altern-des-alpenseglers-1.1839708)
+- 9 Dec 2013 · **io9**: [There is a class of animals that never grow old](http://io9.com/not-all-animals-age-as-they-grow-older-1479604158)
+- 9 Dec 2013 · **NBC News**: [Does Age Bring Death? Not For All Species](http://www.nbcnews.com/id/53784786/ns/technology_and_science-science/)
+- 9 Dec 2013 · **News-Medical**: [Researchers find huge diversity in how different organisms age](https://www.news-medical.net/news/20131209/Researchers-find-huge-diversity-in-how-different-organisms-age.aspx) *(quoted)*
+- 8 Dec 2013 · **Der Spiegel**: [Arten-Vergleich: Altern ist menschlich](http://www.spiegel.de/wissenschaft/natur/altern-verschiedener-arten-der-mensch-ein-sonderfall-a-937817.html)
+- 8 Dec 2013 · **National Geographic**: [Why Do We Age? A 46-Species Comparison](http://phenomena.nationalgeographic.com/2013/12/08/why-do-we-age-a-46-species-comparison/)
+- 8 Dec 2013 · **University of Southern Denmark**: [Surprising diversity in aging revealed in nature](https://www.eurekalert.org/news-releases/785560) *(quoted)*
+- 8 Dec 2013 · **Max Planck Institute for Demographic Research**: [Aging out of bounds](https://www.demogr.mpg.de/en/news_press/news/press/aging_out_of_bounds_3532.htm) *(quoted)*
+- 8 Dec 2013 · **Nature News**: [Strategies for ageing vary widely across 46 species](https://www.nature.com/articles/nature.2013.14322) *(quoted)*
+- 8 Dec 2013 · **ScienceDaily**: [Surprising diversity in aging revealed in nature](https://sciencedaily.com/releases/2013/12/131208133634.htm) *(quoted)*
+- 8 Dec 2013 · **Phys.org**: [Surprising diversity in aging revealed in nature](https://phys.org/news/2013-12-diversity-aging-revealed-nature.pdf) *(quoted)*
+
+<details><summary>Later stories citing this work (7)</summary>
+
+- 11 Jul 2026 · **Washington Weekly Times**: [Scientists have found a Heliconius butterfly that barely seems to age](https://washingtonweeklytimes.com/science-2/scientists-have-found-a-heliconius-butterfly-that-barely-seems-to-age-living-several-times-longer-than-its-close-relatives-and-showing-little-sign-of-physical-decline-and-its-biology-may-ho/)
+- 11 Jul 2026 · **ScienceBlog.com**: [Scientists have found a Heliconius butterfly that barely seems to age](https://scienceblog.com/t-scientists-have-found-a-heliconius-butterfly-that-barely-seems-to-age-living-several-times-longer-than-its-close-relatives-and-showing-little-sign-of-physical-decline-and-its-biology-may-hold-clues/)
+- 12 Dec 2025 · **Forbes**: Meet The World's Oldest Living Land Animal. Hint: He Was Born Before Lightbulbs Existed
+- 31 May 2025 · **Aging-US News**: [Methylation clocks for evaluation of anti-aging interventions](https://doi.org/10.18632/aging.206245)
+- 15 Aug 2024 · **ScienceBlog**: [Stochastic methylation clocks?](https://joshmitteldorf.scienceblog.com/2024/08/14/stochastic-methylation-clocks/)
+- 15 May 2024 · **Aging-US News**: [The beginning of becoming a human](https://doi.org/10.18632/aging.205824)
+- 27 Mar 2024 · **methods.blog**: [Does my species senesce?](https://methodsblog.com/2024/03/27/does-my-species-senesce/)
+
+</details>
+
+### Mortality and life expectancy in European hedgehogs (Animals, 2023)
+
+[Read the paper](https://doi.org/10.3390/ani13040626)
+
+- 21 Sep 2024 · **Mitteldeutscher Rundfunk (MDR)**: [Igel-Zählung im September: Neue Runde!](https://www.mdr.de/wissen/umwelt-klima/igel-zaehlen-maulwurf-zaehlen-tote-igel-verletzte-igel-lebende-maulwurfshuegel-maehroboter100.html)
+- 19 Jul 2024 · **Sciencenet (China)**: [CiteScore 再创新高！Animals 高引文章速览](http://news.sciencenet.cn/htmlnews/2024/7/526721.shtm)
+- 24 May 2024 · **Mitteldeutscher Rundfunk (MDR)**: [Gesucht: Igel und Maulwurf!](https://www.mdr.de/wissen/umwelt-klima/igel-zaehlen-maulwurf-zaehlen-100.html)
+- 27 Feb 2023 · **The Conversation**: [What Denmark's dead hedgehogs tell us about their lives – and how we can help them](https://theconversation.com/what-denmarks-dead-hedgehogs-tell-us-about-their-lives-and-how-we-can-help-them-200150)
+- 26 Feb 2023 · **Free Malaysia Today**: [Hedgehogs might live longer than you think](https://www.freemalaysiatoday.com/category/leisure/2023/02/26/hedgehogs-might-live-longer-than-you-think)
+- 22 Feb 2023 · **Malay Mail**: [How hedgehogs could live longer than we think](https://www.malaymail.com/news/life/2023/02/22/how-hedgehogs-could-live-longer-than-we-think/56133)
+- 20 Feb 2023 · **Euronews**: [World's oldest European hedgehog could provide hope for the future of the species](https://www.euronews.com/green/2023/02/20/worlds-oldest-european-hedgehog-could-provide-hope-for-the-future-of-the-species)
+- 20 Feb 2023 · **scinexx**: [Ältester Igel der Welt entdeckt](https://www.scinexx.de/news/biowissen/aeltester-igel-der-welt-entdeckt/)
+- 17 Feb 2023 · **Hedgehog Street**: [Research: The world's oldest hedgehog](https://www.hedgehogstreet.org/research-oldest-hedgehog/)
+- Feb 2023 · **Defector**: [Thorvald, World's Oldest European Hedgehog, Was Killed By Dog At Age 16](https://defector.com/thorvald-worlds-oldest-european-hedgehog-was-killed-by-dog-at-age-16)
+- 17 Feb 2023 · **ZME Science**: [Citizen science project finds the oldest known European hedgehog](https://www.zmescience.com/science/citizen-science-project-finds-the-oldest-known-european-hedgehog/)
+- 16 Feb 2023 · **El Espectador**: [Descubren al erizo europeo más longevo que ha existido](https://www.elespectador.com/ambiente/descubren-al-erizo-europeo-mas-longevo-que-ha-existido/)
+- Feb 2023 · **Smithsonian Magazine**: [World's Oldest European Hedgehog Found by Citizen Scientists](https://www.smithsonianmag.com/smart-news/worlds-oldest-european-hedgehog-found-by-citizen-scientists-180981665/)
+- Feb 2023 · **Popular Science**: [Why Danish citizen scientists were on a quest to find the oldest European hedgehog](https://www.popsci.com/environment/oldest-european-hedgehog/)
+- Feb 2023 · **KYW Newsradio**: [World's oldest hedgehog discovered](https://www.audacy.com/kywnewsradio/news/national/worlds-oldest-hedgehog-discovered)
+- 15 Feb 2023 · **University of Oxford**: [Scientists find world's oldest European hedgehog](https://www.ox.ac.uk/news/2023-02-15-world-s-oldest-european-hedgehog-found-citizen-science-project)
+- 15 Feb 2023 · **The Guardian**: [World's oldest European hedgehog discovered in Denmark](https://www.pressreader.com/usa/the-guardian-usa/20230215/281689733984476)
+- 15 Feb 2023 · **N+1 (Russia)**: [Самый старый еж дожил до 16 лет. А потом его убила собака](https://nplus1.ru/news/2023/02/15/erinaceus-europaeus)
+
+### The COMPADRE Plant Matrix Database (Journal of Ecology, 2015)
+
+[Read the paper](https://doi.org/10.1111/1365-2745.12334)
+
+- 30 Nov 2015 · **methods.blog**: [A Quickstart Guide for Building Your First R Package](https://methodsblog.wordpress.com/2015/11/30/building-your-first-r-package/)
+- 13 Dec 2014 · **OUPblog**: [Population ecologists scale up](http://blog.oup.com/2014/12/population-ecologists-scale/)
+- 10 Dec 2014 · **The Diamondback**: [Univ. of Md. researchers contribute to national plant species database](http://www.diamondbackonline.com/news/article_e6fab9c6-7ff6-11e4-855e-e3826a57bef4.html)
+- 12 Nov 2014 · **Science World Report**: Scientists Launch Massive Plant Database with Information from Species Across the Globe
+- 12 Nov 2014 · **Scientific Computing**: [Big Data Takes Root in the World of Plant Research](http://www.scientificcomputing.com/news/2014/11/big-data-takes-root-world-plant-research)
+- 12 Nov 2014 · **redOrbit**: [Big Data Takes Root In The World Of Plant Research](http://www.redorbit.com/news/science/1113278293/plant-matrix-database-111214/)
+- 11 Nov 2014 · **DR.dk**: [Forskere samler viden om alle planters liv og død](http://www.dr.dk/Nyheder/Viden/Naturvidenskab/2014/11/11125113.htm)
+- 11 Nov 2014 · **Phys.org**: [Plant library takes on the global weeds menace](http://phys.org/news/2014-11-library-global-weeds-menace.html)
+- 11 Nov 2014 · **(e) Science News**: 'Big Data' takes root in the world of plant research
+- 11 Nov 2014 · **Horticulture Week**: Trinity College Dublin publish plant database
+- 10 Nov 2014 · **Zee News**: New database on plants to spur global research
+- 10 Nov 2014 · **Big News Network**: [New database on plants to spur global research](http://www.bignewsnetwork.com/index.php/sid/227486171)
+- 10 Nov 2014 · **TV2 Fyn**: [Forenede forskerkræfter kan gøre kål på invasive planter](http://www.tv2fyn.dk/article/487520:Forenede-forskerkraefter-kan-gOere-kaal-paa-invasive-planter)
+- 10 Nov 2014 · **The Free Press Journal**: [New database on plants to spur global research](http://freepressjournal.in/new-database-on-plants-to-spur-global-research/)
+- 10 Nov 2014 · **TheJournal.ie**: [Do plants have any good ideas that we can steal?](http://www.thejournal.ie/plants-data-research-ideas-information-1767973-Nov2014/)
+- 10 Nov 2014 · **Irish Examiner**: [Histories of plant life to be shared in conservation bid](http://www.irishexaminer.com/ireland/histories-of-plant-life-to-be-shared-in-conservation-bid-297051.html)
+
+<details><summary>Later stories citing this work (1)</summary>
+
+- 20 May 2016 · **Journal of Ecology blog**: [Endangered Species Day 2016 – Plants are endangered too!](https://jecologyblog.wordpress.com/2016/05/20/endangered-species-day-2016-plants-are-endangered-too/)
+
+</details>
+
+### Zoos through the lens of the IUCN Red List (PLoS ONE, 2013)
+
+[Read the paper](https://doi.org/10.1371/journal.pone.0080311)
+
+- 27 Apr 2014 · **Politiken**: Flere arter skal - måske - reddes i zoo
+- 5 Feb 2014 · **Conservation Jobs UK**: [Conservation in Zoos is "Too Random"](http://www.conservation-jobs.co.uk/60003/conservation-zoos-random/)
+- 22 Jan 2014 · **Conservation Magazine**: [Is conservation work in zoos too random?](http://conservationmagazine.org/2014/01/conservation-work-zoos-random/)
+- 22 Jan 2014 · **Psychology Today**: [Zoo Conservation Efforts Lack Strategy and Are Too Random](http://www.psychologytoday.com/blog/animal-emotions/201401/zoo-conservation-efforts-lack-strategy-and-are-too-random)
+- 21 Jan 2014 · **Zoo's Print**: [Zoos through the lens of the IUCN Red List](http://www.zoosprint.org/ZooPrintMagazine/2014/January/16-24.pdf)
+- 18 Jan 2014 · **Fyens Stiftstidende**: [Zoologiske haver er en blandet dyrehandel](http://www.fyens.dk/article/2439203:Business-Fyn--Zoologiske-haver-er-en-blandet-dyrehandel)
+- 18 Jan 2014 · **Fyens.dk**: [Zoologiske haver er en blandet dyrehandel](http://www.fyens.dk/businessfyn/Zoologiske-haver-er-en-blandet-dyrehandel/artikel/2439203)
+- 16 Jan 2014 · **Jyllands-Posten**: [Truede dyr svigtes af zoologiske haver](http://jyllands-posten.dk/nyviden/ECE6409120/truede-dyr-svigtes-af-zoologiske-haver/)
+- 15 Jan 2014 · **redOrbit**: [Zoo Collaboration Would Benefit Endangered Species, Says Study](http://www.redorbit.com/news/science/1113047561/zoo-collaboration-need-to-help-endangered-species-011514/)
+- 15 Jan 2014 · **Science Newsline**: [Scientists Warn: Conservation Work in Zoos Is Too Random](http://www.sciencenewsline.com/summary/2014011515560024.html)
+- 15 Jan 2014 · **Science Recorder**: [Zoo conservation efforts are too random, scientists say](http://sciencerecorder.com/news/zoo-conservation-efforts-are-too-random-scientists-say/)
+- 15 Jan 2014 · **TV2 Fyn**: [SDU-forskere: Bevaring af truede dyr i Zoo er tilfældig](http://www.tv2fyn.dk/article/444762:SDU-forskere--Bevaring-af-truede-dyr-i-Zoo-er-tilfaeldig)
+- 15 Jan 2014 · **e! Science News**: [Scientists warn: Conservation work in zoos is too random](http://esciencenews.com/articles/2014/01/15/scientists.warn.conservation.work.zoos.too.random)
+
+<details><summary>Later stories citing this work (1)</summary>
+
+- 8 Sep 2020 · **The Conversation**: ['Compassionate conservation': just because we love invasive animals, doesn't mean we should protect them](http://theconversation.com/compassionate-conservation-just-because-we-love-invasive-animals-doesnt-mean-we-should-protect-them-144945)
+
+</details>
+
+### Life history predicts population responses to the weather in mammals (eLife, 2022)
+
+[Read the paper](https://doi.org/10.7554/elife.74161)
+
+- 3 Oct 2023 · **Sciences et Avenir**
+- 3 Oct 2023 · **Yahoo! News France**: [Quels animaux survivront au dérèglement climatique ?](https://fr.news.yahoo.com/quels-animaux-survivront-au-d%C3%A9r%C3%A8glement-125328666.html)
+- 11 Sep 2022 · **CNN Indonesia**: [Banyak Anak Banyak Rejeki? Hewan Buktikan Salah saat Pemanasan Global](https://www.cnnindonesia.com/teknologi/20220907194523-199-844782/banyak-anak-banyak-rejeki-hewan-buktikan-salah-saat-pemanasan-global)
+- 30 Aug 2022 · **Yale Environment 360**: [Mammals With Fewer Young Are More Resilient Against Extreme Weather, Study Suggests](https://e360.yale.edu/digest/long-lived-mammals-few-offspring-climate-change)
+- 29 Aug 2022 · **Science Springs**: [Which animals can best withstand climate change? (SDU release)](https://sciencesprings.wordpress.com/2022/08/29/from-the-university-of-southern-denmark-syddansk-universitetdk-which-animals-can-best-withstand-climate-change/)
+- 29 Aug 2022 · **ScienceAlert**: [An Animal's Lifespan Hints at How Well It Copes With Climate Change, Says Study](https://www.sciencealert.com/an-animals-lifespan-hints-at-how-well-it-copes-with-climate-change-says-study)
+- 25 Aug 2022 · **CORDIS EU**: [These animals will survive climate change](https://cordis.europa.eu/article/id/442049-trending-science-these-animals-will-survive-climate-change)
+- 25 Aug 2022 · **Skeptical Science**: [New Research for Week #34 2022](http://www.skepticalscience.com/news.php)
+- Jul 2022 · **University of Southern Denmark**: [Which mammals are least affected by extreme weather? (eLife study)](https://www.eurekalert.org/news-releases/962332) *(quoted)*
+
+<details><summary>Later stories citing this work (1)</summary>
+
+- 28 Feb 2025 · **Inside Climate News**: Birds That Live Long and Slow May Be More Vulnerable to Climate Change, Research Finds
+
+</details>
+
+### Plant demographic knowledge is biased towards temperate regions (Oikos, 2024)
+
+[Read the paper](https://doi.org/10.1111/oik.10250)
+
+- 1 Dec 2023 · **Science Report**: [I vesten forsker vi mest i egen navle – det former vores forståelse for verden](https://sciencereport.dk/samfund/i-vesten-forsker-vi-mest-i-egen-navle-det-former-vores-forstaaelse-for-verden/) *(quoted)*
+- 24 Nov 2023 · **DR**: [Vores Vejr: coverage of research on distribution of demographic knowledge in plants](https://www.dr.dk/drtv/se/vores-vejr_421789) *(quoted)*
+- 18 Nov 2023 · **Globalnyt**: [Glemmer vi artsrigdommen på vores grønne planet?](https://globalnyt.dk/glemmer-vi-artsrigdommen-paa-vores-groenne-planet/) *(quoted)*
+- 10 Nov 2023 · **Swift Telecast**: [How wealthy countries' research skews our knowledge of plants](https://swifttelecast.com/how-wealthy-countries-research-skews-our-knowledge-of-plants/)
+- 9 Nov 2023 · **University of Southern Denmark**: [Wealthy countries' research skews our knowledge of plants](https://www.sdu.dk/en/om-sdu/fakulteterne/naturvidenskab/nyheder-2023/plant-bias) *(quoted)*
+- 9 Nov 2023 · **Phys.org**: [How wealthy countries' research skews our knowledge of plants](https://phys.org/news/2023-11-wealthy-countries-skews-knowledge.html)
+- 9 Nov 2023 · **EurekAlert!**: [Wealthy countries' research skews our knowledge of plants](https://www.eurekalert.org/news-releases/1007520)
+
+### The emergence of longevous populations (PNAS, 2016)
+
+[Read the paper](https://doi.org/10.1073/pnas.1612191113)
+
+- 2 Mar 2017 · **Health Medicinet**: [PNAS announces 6 2016 Cozzarelli Prize recipients](http://healthmedicinet.com/news/pnas-announces-6-2016-cozzarelli-prize-recipients/)
+- 22 Nov 2016 · **Pacific Standard**: [Could Living Longer Mean Greater Equality in Lifespans?](https://psmag.com/could-living-longer-mean-greater-equality-in-lifespans-456dfa739181)
+- Nov 2016 · **Duke Today**: [Life expectancy grows, but men still lagging](https://today.duke.edu/2016/11/life-expectancy-grows-men-still-lagging)
+
+<details><summary>Later stories citing this work (4)</summary>
+
+- 8 Jul 2021 · **Longevity.Technology**: [Invariant rate of aging – understanding the hypothesis](https://www.longevity.technology/invariant-rate-of-aging-understanding-the-hypothesis/)
+- 12 Oct 2020 · **MSN Israel**: לעצור את השעון: איך ניתן לעכב את הזדקנות מערכת החיסון?
+- 18 Aug 2020 · **Medical News Today**: [Immune aging and how to combat it](https://www.medicalnewstoday.com/articles/immune-aging-and-how-to-combat-it)
+- 19 Aug 2018 · **Daniel Lemire's blog**: [Science and Technology links (August 19th, 2018)](https://lemire.me/blog/2018/08/19/science-and-technology-links-august-19th-2018/)
+
+</details>
+
+### Hedgehogs as a reservoir of mecC-MRSA (PLoS ONE, 2019)
+
+[Read the paper](https://doi.org/10.1371/journal.pone.0222031)
+
+- 19 Sep 2019 · **Bioengineer.org**: [New research shows that European hedgehogs in Denmark carry a secret](https://bioengineer.org/new-research-shows-that-european-hedgehogs-in-denmark-carry-a-secret/)
+- Sep 2019 · **University of Southern Denmark**: [Nyt studie viser, at de danske pindsvin bærer på en hemmelighed](https://www.sdu.dk/da/om-sdu/fakulteterne/naturvidenskab/nyheder2019/pindsvin_baerer_hemmelighed)
+
+<details><summary>Later stories citing this work (4)</summary>
+
+- 22 Apr 2022 · **MedicalXpress**: [Emerging superbug MRSA in humans found in urban hedgehogs in Finland](https://medicalxpress.com/news/2022-04-emerging-superbug-mrsa-humans-urban.html)
+- 21 Apr 2022 · **EurekAlert!**: [Emerging superbug MRSA in humans found in urban hedgehogs in Finland](https://www.eurekalert.org/news-releases/950222)
+- 24 Jan 2022 · **Elementy.ru**: [Устойчивые к метициллину штаммы S. aureus были у ежей ещё до открытия антибиотиков](https://elementy.ru/novosti_nauki/433926/Ustoychivye_k_metitsillinu_shtammy_S_aureus_byli_u_ezhey_eshche_do_otkrytiya_antibiotikov)
+- 5 Jan 2022 · **Gizmodo (io9)**: [Hedgehogs to Blame for a MRSA Superbug, Not Modern Antibiotics, Study Suggests](https://gizmodo.com/hedgehogs-to-blame-for-a-mrsa-superbug-not-modern-anti-1848301189)
+
+</details>
+
+### Demographic responses of mammals to climate change (Journal of Animal Ecology, 2021)
+
+[Read the paper](https://doi.org/10.1111/1365-2656.13467)
+
+- 28 May 2021 · **The Wildlife Society**: [Researchers seek fuller look at climate change and mammals](https://wildlife.org/researchers-seek-fuller-look-at-climate-change-and-mammals/)
+- 14 Apr 2021 · **World Economic Forum (Forum:Blog)**: Climate change will hit 'endemic' plants and animals the hardest, study warns
+- 9 Apr 2021 · **University of Oxford**: [Researchers say we don't know how most mammals will respond to climate change](https://www.ox.ac.uk/news/2021-04-09-researchers-say-we-don-t-know-how-most-mammals-will-respond-climate-change)
+
+<details><summary>Later stories citing this work (3)</summary>
+
+- 10 Dec 2023 · **The Hindu**: [What stones inside fish ears are telling us about climate change](https://www.thehindu.com/sci-tech/science/what-stones-inside-fish-ears-are-telling-us-about-climate-change/article67621163.ece)
+- 4 Dec 2023 · **AllAfrica**
+- 30 Nov 2023 · **Animal Ecology in Focus**: [Key Concepts in Ecology: Life histories](https://animalecologyinfocus.com/2023/11/30/key-concepts-in-ecology-life-histories/)
+
+</details>
+
+### Social organisation predicts lifespan in mammals (Ecology and Evolution, 2026)
+
+[Read the paper](https://doi.org/10.1002/ece3.73587)
+
+- 29 May 2026 · **Kristeligt Dagblad**: Mennesket er et socialt dyr *(quoted)*
+- 22 May 2026 · **Phys.org**: [Social mammals live longer—but bigger groups don't add that many extra years](https://phys.org/news/2026-05-social-mammals-longer-bigger-groups.html)
+- 21 May 2026 · **University of Southern Denmark**: [Social mammals live longer – but there is a price](https://www.sdu.dk/en/om-sdu/fakulteterne/naturvidenskab/nyheder-2026/social-mammals) *(quoted)*
+- 21 May 2026 · **EurekAlert!**: [Social mammals live longer – but bigger groups don't add many extra years](https://www.eurekalert.org/news-releases/1129230) *(quoted)*
+- 14 May 2026 · **Fight Aging!**: [Examining Forms of Social Organization and Species Longevity in Mammals](https://www.fightaging.org/archives/2026/05/form-of-social-organization-correlates-with-species-longevity-in-mammals/)
+
+### Climate shifts grey seal phenology via age structure (Proc. R. Soc. B, 2021)
+
+[Read the paper](https://doi.org/10.1098/rspb.2021.2284)
+
+- 5 Apr 2022 · **Newsbreak**: [Some unusual ways climate change is affecting animal species](https://www.newsbreak.com/news/2513576923011/some-unusual-ways-climate-change-is-affecting-animal-species)
+- 19 Feb 2022 · **The News Lens (Taiwan)**: [研究：氣候變遷導致動物異象](https://www.thenewslens.com/article/162968)
+- 13 Feb 2022 · **MSN**: [Some unusual ways climate change is affecting animal species](https://www.msn.com/en-xl/europe/other/some-unusual-ways-climate-change-is-affecting-animal-species/ar-AATMGY3)
+- 12 Feb 2022 · **WLEC News**: [Polar bear inbreeding and penguin 'divorces': Weird ways climate change is affecting animal species](https://www.wlec.com/us-news/polar-bear-inbreeding-and-penguin-divorces-weird-ways-climate-change-is-affecting-animal-species/)
+- Dec 2021 · **Good Morning America (ABC News)**: [Climate change is affecting when grey seals give birth, scientists say](https://www.goodmorningamerica.com/news/story/climate-change-affecting-grey-seals-give-birth-scientists-81447030)
+
+### Short-lived plants respond more strongly to climate (Nature Communications, 2021)
+
+[Read the paper](https://doi.org/10.1038/s41467-021-21977-9)
+
+- 4 May 2021 · **AZoCleantech**: [Climate Change may Lead to Changes in Plant Biodiversity in the World's Drylands](https://www.azocleantech.com/news.aspx)
+- 4 May 2021 · **AZO Life Sciences**: [Plant biodiversity is sensitive to precipitation changes, shows study](https://www.azolifesciences.com/news/20210504/Plant-biodiversity-is-sensitive-to-precipitation-changes-shows-study.aspx)
+- 3 May 2021 · **ScienceDaily**: [Less precipitation means less plant diversity](https://www.sciencedaily.com/releases/2021/05/210503104810.htm)
+- 23 Mar 2021 · **ScienceDaily**: [Short-lived plant species are more climate-sensitive](https://www.sciencedaily.com/releases/2021/03/210323103823.htm)
+- 23 Mar 2021 · **idw – Informationsdienst Wissenschaft**: [Short-lived plant species are more climate-sensitive](https://idw-online.de/en/news765431)
+
+### Data gaps for comparative and conservation biology (PNAS, 2019)
+
+[Read the paper](https://doi.org/10.1073/pnas.1816367116)
+
+- 6 Oct 2020 · **The Conversation (France)**: [Débat : Des zoos, pour quoi faire ?](https://theconversation.com/debat-des-zoos-pour-quoi-faire-147321)
+- 19 Sep 2020 · **VB Profiles**: [Silent Forest and Species360 Create Global Index to Pinpoint Songbirds at Risk](https://www.vbprofiles.com/press_releases/5f655b8c9490491671ce09a2)
+- 17 May 2019 · **World Economic Forum (Forum:Blog)**: We are severely underestimating the problem of endangered species, a report says
+- Apr 2019 · **Phys.org**: [Study shows zoos and aquariums dramatically increase information needed to help save species](https://m.phys.org/news/2019-04-zoos-aquariums-species.html)
+- 24 Apr 2019 · **easternblot.net**: [What the zoo can do for you (and animal conservation)](https://easternblot.net/2019/04/24/what-zoo-can-do/)
+
+### Fast–slow continuum and reproductive strategies in plants (PNAS, 2016)
+
+[Read the paper](https://doi.org/10.1073/pnas.1506215112)
+
+- 22 Dec 2015 · **University of Queensland**: [Plant life history strategies framework (Salguero-Gómez)](https://news.uq.edu.au/node/118464)
+- 21 Dec 2015 · **Phys.org**: [Study explains the worldwide variation in plant life-histories](https://phys.org/news/2015-12-worldwide-variation-life-histories.pdf)
+- Dec 2015 · **Radboud University / WUR**: [Same two reasons structure plant life history variation worldwide](https://www.wur.nl/es/news/Same-two-reasons-structure-plant-life-history-variation-worldwide-1.htm)
+- 21 Dec 2015 · **EurekAlert!**: [New framework unlocks secret life of plants, with land management to benefit](http://www.eurekalert.org/pub_releases/2015-12/uoq-nfu122115.php)
+
+<details><summary>Later stories citing this work (1)</summary>
+
+- 6 Aug 2017 · **Journal of Ecology blog**: [When are traits functional?](https://jecologyblog.wordpress.com/2017/08/06/when-are-traits-functional/)
+
+</details>
+
+### Essential Biodiversity Variables on species traits (Nature Ecology & Evolution, 2018)
+
+[Read the paper](https://doi.org/10.1038/s41559-018-0667-3)
+
+- 30 Dec 2018 · **madri+d**: [Un estudio proporciona un marco nuevo para medir rasgos animales y vegetales](http://www.madrimasd.org/notiweb/noticias/un-estudio-proporciona-un-marco-nuevo-medir-rasgos-animales-vegetales-en-pos-los-objetivos-sostenibilidad)
+- 15 Nov 2018 · **Phys.org**: [Study provides framework to measure animal and plant traits for sustainability goals](https://phys.org/news/2018-11-framework-animal-traits-sustainability-goals.html)
+- 14 Nov 2018 · **CORDIS (European Commission)**: [Study provides framework to measure animal and plant traits for sustainability goals](http://cordis.europa.eu/news/rcn/130281_en.html)
+- 18 Sep 2018 · **University of Oxford Science Blog**: [Big data's crucial role for future of ecology and conservation](http://www.ox.ac.uk/news/science-blog/big-data%E2%80%99s-crucial-role-future-ecology-and-conservation)
+- 18 Sep 2018 · **Technology Org**: [Measuring species traits to monitor biodiversity](https://www.technology.org/2018/09/18/measuring-species-traits-to-monitor-biodiversity/)
+
+### Ecology of suburban juvenile hedgehogs (Ecology and Evolution, 2019)
+
+[Read the paper](https://doi.org/10.1002/ece3.5764)
+
+- 6 Nov 2019 · **Syddansk Universitet**: Pindsvineunger klarer sig i forstæderne *(quoted)*
+
+<details><summary>Later stories citing this work (3)</summary>
+
+- 1 Oct 2026 · **Yahoo! News France**: Vous croisez un hérisson en automne : faut-il forcément l'aider ?
+- 1 Oct 2026 · **20 Minutes**
+- 10 Nov 2024 · **Phys.org**: [When should you rescue a hedgehog? An expert guide](https://phys.org/news/2024-11-hedgehog-expert.html)
+
+</details>
+
+### BaSTA: Bayesian survival trajectory analysis (Methods in Ecology and Evolution, 2012)
+
+[Read the paper](https://doi.org/10.1111/j.2041-210x.2012.00186.x)
+
+- 29 May 2013 · **methods.blog**: [Out of the jungle of demographic analyses](http://methodsblog.wordpress.com/2013/05/29/out-of-the-jungle-of-demographic-analyses/)
+- 26 Apr 2012 · **Carl Boettiger (blog)**: [2012-04-20](http://www.carlboettiger.info/2012/04/26/2012-04-20.html)
+- 29 Mar 2012 · **The Guardian**: [The uncertainty of deaths](http://www.theguardian.com/science/grrlscientist/2012/mar/29/1)
+
+<details><summary>Later stories citing this work (1)</summary>
+
+- 7 Aug 2015 · **World News Network**: [GPS transmitters can protect animals from poaching (Max Planck)](http://article.wn.com/view/2015/08/07/GPS_transmitters_can_protect_animals_from_poaching_MaxPlanck/)
+
+</details>
+
+### An emerging role of zoos to conserve biodiversity (Science, 2011)
+
+[Read the paper](https://doi.org/10.1126/science.1200674)
+
+- 18 Mar 2011 · **Max Planck Institute for Demographic Research**: [Species protection: Max Planck researchers urge more prominent role for zoos](https://demogr.mpg.de/en/news_events_6123/news_press_releases_4630/press/species_protection_max_planck_researchers_urge_more_prominent_role_for_zoos_1861)
+
+<details><summary>Later stories citing this work (3)</summary>
+
+- 27 Aug 2018 · **The Independent**
+- 24 Aug 2018 · **The Conversation**: [How London Zoo's big 'weigh in' could help conservation in the wild](https://theconversation.com/how-london-zoos-big-weigh-in-could-help-conservation-in-the-wild-102127)
+- 14 Jun 2017 · **The Conversation**: [Zoos aren't Victorian-era throwbacks: they're important in saving species](http://theconversation.com/zoos-arent-victorian-era-throwbacks-theyre-important-in-saving-species-78533)
+
+</details>
+
+### Demographic amplification predicts plant invasiveness (Nature Communications, 2019)
+
+[Read the paper](https://doi.org/10.1038/s41467-019-13556-w)
+
+- 9 Dec 2019 · **Seed Daily**: [Resilient, opportunistic plants are most invasive threat, study shows](http://www.seeddaily.com/reports/Resilient_opportunistic_plants_are_most_invasive_threat_study_shows_999.html)
+- 6 Dec 2019 · **7th Space**: [Breakthrough in battle against invasive plants](http://7thspace.com/headlines/1061056/breakthrough_in_battle_against_invasive_plants.html)
+- 6 Dec 2019 · **SeedQuest**: [Breakthrough in battle against invasive plants](http://www.seedquest.com/news.php)
+- 6 Dec 2019 · **Breitbart News Network**: [Resilient, opportunistic plants are most invasive threat, study shows](http://www.breitbart.com/news/resilient-opportunistic-plants-are-most-invasive-threat-study-shows/)
+
+### Pace of life and the shape of animal life histories (Nature Ecology & Evolution, 2019)
+
+[Read the paper](https://doi.org/10.1038/s41559-019-0938-7)
+
+- 9 Jul 2019 · **Nature Ecology & Evolution Community**: [Mapping out the shape and pace of animal life cycles](http://natureecoevocommunity.nature.com/users/263449-kevin-healy/posts/50930-mapping-out-the-shape-and-pace-of-animal-life-cycles)
+
+<details><summary>Later stories citing this work (3)</summary>
+
+- 12 Dec 2025 · **Yahoo!**: Is the Secret to Long Life Freedom From Procreation?
+- 10 Oct 2025 · **The Conversation**: Why do so many female animals live longer than males? New research
+- 23 Dec 2024 · **ScienceAlert**: [Whales Can Live Up to Twice as Long as We Thought, Scientists Say](https://www.sciencealert.com/whales-can-live-up-to-twice-as-long-as-we-thought-scientists-say)
+
+</details>
+
+### Vegetation dynamics under Soay sheep grazing (Journal of Ecology, 2021)
+
+[Read the paper](https://doi.org/10.1111/1365-2745.13782)
+
+- 12 Oct 2022 · **Botanics Stories (RBGE)**: [Dr Robin Pakeman, James Hutton Institute](https://stories.rbge.org.uk/archives/36830)
+- 23 Dec 2021 · **Imperial College London**: [Sheep studies and community coalescence: News from the College](https://www.imperial.ac.uk/news/232879/sheep-studies-community-coalescence-news-from)
+- 10 Dec 2021 · **Journal of Ecology blog**: [Editor's Choice: Volume 109 Issue 12](https://jecologyblog.com/2021/12/10/editors-choice-volume-109-issue-12/)
+
+### Mistletoe survey on Funen
+
+- 4 Mar 2015 · **Videnskab.dk**: [Hjælp en forsker: Hvor vokser der mistelten?](https://videnskab.dk/kort-nyt/hjaelp-en-forsker-hvor-vokser-der-mistelten) *(quoted)*
+- 26 Feb 2015 · **SDU.dk**: [Har du set mistelten på Fyn?](https://www.sdu.dk/Om_SDU/Fakulteterne/Naturvidenskab/Nyheder/2015_26_02_mistelten) *(quoted)*
+
+### Local adaptation in common frog spawning date (PNAS, 2010)
+
+[Read the paper](https://doi.org/10.1073/pnas.0913792107)
+
+- 20 May 2010 · **Elements (Imperial)**: [Frogspawn levels under threat from changing temperatures](http://www.elements-science.co.uk/2010/05/20/frogspawn-levels-under-threat-from-changing-temperatures/)
+- 20 Apr 2010 · **Imperial College London**: [Concern that British common frogs could croak it](https://www.imperial.ac.uk/news/88241/concern-that-british-common-frogs-could/)
+
+### European mistletoe demography (Journal of Ecology, 2026)
+
+[Read the paper](https://doi.org/10.1111/1365-2745.70339)
+
+- 2 Jun 2026 · **The News Intel**: [European mistletoes are unusual plants in lots of ways – but not in their demographic strategy](https://thenewsintel.com/european-mistletoes-are-unusual-plants-in-lots-of-ways-but-not-in-their-demographic-strategy/)
+- 2 Jun 2026 · **Journal of Ecology blog**: [European mistletoes are unusual plants in lots of ways – but not in their demographic strategy](https://jecologyblog.com/2026/06/02/european-mistletoes-are-unusual-plants-in-lots-of-ways-but-not-in-their-demographic-strategy/)
+
+### Rcompadre and Rage R packages (Methods in Ecology and Evolution, 2022)
+
+[Read the paper](https://doi.org/10.1111/2041-210x.13792)
+
+- 5 Apr 2022 · **methods.blog**: [April 2022 Issue Out Now!](https://methodsblog.com/2022/04/05/april-2022-issue-out-now/)
+
+<details><summary>Later stories citing this work (1)</summary>
+
+- 25 Sep 2024 · **Animal Ecology in Focus**: [Lizard population responses to climate and fire regimes](https://animalecologyinfocus.com/2024/09/25/lizard-population-responses-to-climate-and-fire-regimes-new-pathways-to-ecological-resilience/)
+
+</details>
+
+### Genetic structure of Danish hedgehogs (PLoS ONE, 2020)
+
+[Read the paper](https://doi.org/10.1371/journal.pone.0227205)
+
+- 18 Mar 2020 · **PLOS ONE blog (EveryONE)**: [Maximizing the rigor and reproducibility of citizen science in ecological research](https://everyone.plos.org/2020/03/18/citizen-science/)
+
+<details><summary>Later stories citing this work (1)</summary>
+
+- 4 Dec 2024 · **ScienceNordic**: [Time for action! The hedgehog is at risk of becoming an endangered species](https://www.sciencenordic.com/animals/time-for-action-the-hedgehog-is-at-risk-of-becoming-an-endangered-species/2437177)
+
+</details>
+
+### The diversity of population responses to environmental change (Ecology Letters, 2019)
+
+[Read the paper](https://doi.org/10.1111/ele.13195)
+
+- 22 Feb 2019 · **The Conversation**: [Endangered species could be saved from extinction by mathematical models – here's how](http://theconversation.com/endangered-species-could-be-saved-from-extinction-by-mathematical-models-heres-how-110522)
+- 15 Jan 2019 · **Laboratory Equipment**: [New Mathematical Model Can Help Save Endangered Species](https://www.laboratoryequipment.com/news/2019/01/new-mathematical-model-can-help-save-endangered-species)
+
+### Heterogeneity and sex differences in mortality (Journal of Animal Ecology, 2017)
+
+[Read the paper](https://doi.org/10.1111/1365-2656.12677)
+
+- 27 Apr 2017 · **EurekAlert!**: [The key to long female lives may be heterogeneity](https://www.eurekalert.org/pub_releases/2017-04/uosd-tkt042717.php)
+- 27 Apr 2017 · **Phys.org**: [The key to long female lives may be heterogeneity](https://phys.org/news/2017-04-key-female-heterogeneity.html)
+
+### Senescence is not inevitable (Biogerontology, 2017)
+
+[Read the paper](https://doi.org/10.1007/s10522-017-9727-3)
+
+- 12 Nov 2021 · **USA Today**: [Fact check: False claim that COVID-19 vaccine contains a species of hydra](https://www.usatoday.com/story/news/factcheck/2021/11/12/fact-check-false-claim-hydra-vulgaris-covid-19-vaccine/6356471001/) *(quoted)*
+
+### Expert comment
+
+- Sep 2021 · **Focus (Italy)**: [La terza età degli animali](https://www.focus.it/ambiente/animali/terza-eta-animali) *(quoted)*
+
+### The Danish Hedgehog Project
+
+- 20 Jan 2020 · **Videnskab.dk**: Det Danske Pindsvineprojekt: Hvordan har vores pindsvin det egentlig derude?
+
+### Great tit nest box warming experiment (published in Ecology and Evolution, 2021)
+
+[Read the paper](https://doi.org/10.1002/ece3.7565)
+
+- 16 Jun 2018 · **Frederiksborg Amts Avis**: Musvitter hjælper klimaforskere
+
+### COMADRE: a global database of animal demography (Journal of Animal Ecology, 2016)
+
+[Read the paper](https://doi.org/10.1111/1365-2656.12482)
+
+- 27 Jan 2016 · **Max Planck Institute for Demographic Research**: [COMADRE: Uniform data for biodemography](https://www.demogr.mpg.de/en/news_events_6123/news_press_releases_4630/news/comadre_uniform_data_for_biodemography_4448)
+
+### Pace and shape of senescence in angiosperms (Journal of Ecology, 2013)
+
+[Read the paper](https://doi.org/10.1111/1365-2745.12084)
+
+
+<details><summary>Later stories citing this work (1)</summary>
+
+- 14 Aug 2018 · **Journal of Ecology blog**: [Editor's Choice: Variation in senescence](https://jecologyblog.wordpress.com/2018/08/14/editors-choice-variation-in-senescence/)
+
+</details>
+
+---
+
+*Compiled from SDU's research portal, Altmetric and web searches. Last updated 9 December 2026. Syndicated reprints of the same story are listed once.*
