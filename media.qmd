@@ -20,12 +20,12 @@ My research has been covered in the press, on radio and television, and on scien
 [Read the paper](https://doi.org/10.1038/nature12789)
 
 - 13 Jul 2016 · **Science News**: [Organisms age in myriad ways — and some might not even bother](https://www.sciencenews.org/article/organisms-age-myriad-ways-and-some-might-not-even-bother)
-- 12 Nov 2014 · **Videnskab.dk**: Stem på Årets Danske Forskningsresultat 2014 (nomination)
+- 12 Nov 2014 · **Videnskab.dk**: [Stem på Årets Danske Forskningsresultat 2014](https://videnskab.dk/om-videnskabdk/stem-paa-aarets-danske-forskningsresultat-2014/) (nomination)
 - 28 Feb 2014 · **Faculty of 1000**: [Article recommendation: Diversity of ageing across the tree of life](https://dx.doi.org/10.3410/f.718201299.793491436)
 - 25 Feb 2014 · **Deccan Herald**: [Age does not matter?](http://www.deccanherald.com/content/388178/age-does-not-matter.html)
 - 21 Feb 2014 · **Mannheimer Morgen**: [Sterberisiko muss nicht mit dem Alter steigen](http://www.morgenweb.de/nachrichten/wissenschaft/sterberisiko-muss-nicht-mit-dem-alter-steigen-1.1411342)
 - 2014 · **The Conversation**: [Why do humans deteriorate with age? It's a biological puzzle](http://bit.ly/1jIUEEO) *(article by me)*
-- 29 Dec 2013 · **Nature Middle East**: The quest for immortality: Can science make it happen?
+- 29 Dec 2013 · **Nature Middle East**: [The quest for immortality: Can science make it happen?](https://nme.natureasia.com/en/nmiddleeast/article/10.1038/nmiddleeast.2013.256)
 - 22 Dec 2013 · **ABC News**: Scientists Search for Ways to Beat the Aging Process
 - 13 Dec 2013 · **ScienceNordic**: [Ageing: Theory needs to be revised](http://sciencenordic.com/ageing-theory-needs-be-revised)
 - 12 Dec 2013 · **Nature Podcast**: [Growing Old Gracefully (podcast segment)](http://www.nature.com/nature/podcast/index-2013-12-12.html)
@@ -52,7 +52,7 @@ My research has been covered in the press, on radio and television, and on scien
 <details><summary>Later stories citing this work (7)</summary>
 
 - 11 Jul 2026 · **Washington Weekly Times**: [Scientists have found a Heliconius butterfly that barely seems to age](https://washingtonweeklytimes.com/science-2/scientists-have-found-a-heliconius-butterfly-that-barely-seems-to-age-living-several-times-longer-than-its-close-relatives-and-showing-little-sign-of-physical-decline-and-its-biology-may-ho/)
-- 11 Jul 2026 · **ScienceBlog.com**: Scientists have found a Heliconius butterfly that barely seems to age
+- 11 Jul 2026 · **ScienceBlog.com**: [Scientists have found a Heliconius butterfly that barely seems to age](https://scienceblog.com/?p=582138)
 - 12 Dec 2025 · **Forbes**: Meet The World's Oldest Living Land Animal. Hint: He Was Born Before Lightbulbs Existed
 - 31 May 2025 · **Aging-US News**: [Methylation clocks for evaluation of anti-aging interventions](https://doi.org/10.18632/aging.206245)
 - 15 Aug 2024 · **ScienceBlog**: [Stochastic methylation clocks?](https://joshmitteldorf.scienceblog.com/2024/08/14/stochastic-methylation-clocks/)
@@ -90,7 +90,7 @@ My research has been covered in the press, on radio and television, and on scien
 
 - 30 Nov 2015 · **methods.blog**: [A Quickstart Guide for Building Your First R Package](https://methodsblog.wordpress.com/2015/11/30/building-your-first-r-package/)
 - 13 Dec 2014 · **OUPblog**: [Population ecologists scale up](http://blog.oup.com/2014/12/population-ecologists-scale/)
-- 10 Dec 2014 · **The Diamondback**: Univ. of Md. researchers contribute to national plant species database
+- 10 Dec 2014 · **The Diamondback**: [Univ. of Md. researchers contribute to national plant species database](https://psla.umd.edu/news/dr-maile-neel-research-contributes-national-plant-species-database) (repost on UMD site)
 - 12 Nov 2014 · **Science World Report**: Scientists Launch Massive Plant Database with Information from Species Across the Globe
 - 12 Nov 2014 · **Scientific Computing**: [Big Data Takes Root in the World of Plant Research](http://www.scientificcomputing.com/news/2014/11/big-data-takes-root-world-plant-research)
 - 12 Nov 2014 · **redOrbit**: Big Data Takes Root In The World Of Plant Research
@@ -119,7 +119,7 @@ My research has been covered in the press, on radio and television, and on scien
 - 5 Feb 2014 · **Conservation Jobs UK**: [Conservation in Zoos is "Too Random"](http://www.conservation-jobs.co.uk/60003/conservation-zoos-random/)
 - 22 Jan 2014 · **Conservation Magazine**: [Is conservation work in zoos too random?](http://conservationmagazine.org/2014/01/conservation-work-zoos-random/)
 - 22 Jan 2014 · **Psychology Today**: [Zoo Conservation Efforts Lack Strategy and Are Too Random](http://www.psychologytoday.com/blog/animal-emotions/201401/zoo-conservation-efforts-lack-strategy-and-are-too-random)
-- 21 Jan 2014 · **Zoo's Print**: Zoos through the lens of the IUCN Red List
+- 21 Jan 2014 · **Zoo's Print**: [Zoos through the lens of the IUCN Red List](https://zoosprint.org/index.php/zp/article/view/846)
 - 18 Jan 2014 · **Fyens Stiftstidende**: [Zoologiske haver er en blandet dyrehandel](http://www.fyens.dk/article/2439203:Business-Fyn--Zoologiske-haver-er-en-blandet-dyrehandel)
 - 18 Jan 2014 · **Fyens.dk**: [Zoologiske haver er en blandet dyrehandel](http://www.fyens.dk/businessfyn/Zoologiske-haver-er-en-blandet-dyrehandel/artikel/2439203)
 - 16 Jan 2014 · **Jyllands-Posten**: [Truede dyr svigtes af zoologiske haver](http://jyllands-posten.dk/nyviden/ECE6409120/truede-dyr-svigtes-af-zoologiske-haver/)
@@ -146,7 +146,7 @@ My research has been covered in the press, on radio and television, and on scien
 - 29 Aug 2022 · **Science Springs**: [Which animals can best withstand climate change? (SDU release)](https://sciencesprings.wordpress.com/2022/08/29/from-the-university-of-southern-denmark-syddansk-universitetdk-which-animals-can-best-withstand-climate-change/)
 - 29 Aug 2022 · **ScienceAlert**: [An Animal's Lifespan Hints at How Well It Copes With Climate Change, Says Study](https://www.sciencealert.com/an-animals-lifespan-hints-at-how-well-it-copes-with-climate-change-says-study)
 - 25 Aug 2022 · **CORDIS EU**: [These animals will survive climate change](https://cordis.europa.eu/article/id/442049-trending-science-these-animals-will-survive-climate-change)
-- 25 Aug 2022 · **Skeptical Science**: New Research for Week #34 2022
+- 25 Aug 2022 · **Skeptical Science**: [New Research for Week #34 2022](https://skepticalscience.com/news.php?n=5457)
 - Jul 2022 · **University of Southern Denmark**: [Which mammals are least affected by extreme weather? (eLife study)](https://www.eurekalert.org/news-releases/962332) *(quoted)*
 
 <details><summary>Later stories citing this work (1)</summary>
@@ -172,7 +172,7 @@ My research has been covered in the press, on radio and television, and on scien
 [Read the paper](https://doi.org/10.1073/pnas.1612191113)
 
 - 2 Mar 2017 · **Health Medicinet**: [PNAS announces 6 2016 Cozzarelli Prize recipients](http://healthmedicinet.com/news/pnas-announces-6-2016-cozzarelli-prize-recipients/)
-- 22 Nov 2016 · **Pacific Standard**: Could Living Longer Mean Greater Equality in Lifespans?
+- 22 Nov 2016 · **Pacific Standard**: [Could Living Longer Mean Greater Equality in Lifespans?](https://psmag.com/?p=18229)
 - Nov 2016 · **Duke Today**: [Life expectancy grows, but men still lagging](https://today.duke.edu/2016/11/life-expectancy-grows-men-still-lagging)
 
 <details><summary>Later stories citing this work (4)</summary>
@@ -262,8 +262,8 @@ My research has been covered in the press, on radio and television, and on scien
 
 - 22 Dec 2015 · **University of Queensland**: Plant life history strategies framework (Salguero-Gómez)
 - 21 Dec 2015 · **Phys.org**: [Study explains the worldwide variation in plant life-histories](https://phys.org/news/2015-12-worldwide-variation-life-histories.pdf)
-- Dec 2015 · **Radboud University / WUR**: Same two reasons structure plant life history variation worldwide
-- 21 Dec 2015 · **EurekAlert!**: New framework unlocks secret life of plants, with land management to benefit
+- Dec 2015 · **Radboud University / WUR**: [Same two reasons structure plant life history variation worldwide](https://www.wur.nl/fr/news/Same-two-reasons-structure-plant-life-history-variation-worldwide-1.htm)
+- 21 Dec 2015 · **EurekAlert!**: [New framework unlocks secret life of plants, with land management to benefit](https://www.eurekalert.org/news-releases/613600)
 
 <details><summary>Later stories citing this work (1)</summary>
 
@@ -336,7 +336,7 @@ My research has been covered in the press, on radio and television, and on scien
 
 [Read the paper](https://doi.org/10.1038/s41559-019-0938-7)
 
-- 9 Jul 2019 · **Nature Ecology & Evolution Community**: Mapping out the shape and pace of animal life cycles
+- 9 Jul 2019 · **Nature Ecology & Evolution Community**: [Mapping out the shape and pace of animal life cycles](https://communities.springernature.com/posts/mapping-out-the-shape-and-pace-of-animal-life-cycles)
 
 <details><summary>Later stories citing this work (3)</summary>
 
@@ -357,7 +357,7 @@ My research has been covered in the press, on radio and television, and on scien
 ### Mistletoe survey on Funen
 
 - 4 Mar 2015 · **Videnskab.dk**: [Hjælp en forsker: Hvor vokser der mistelten?](https://videnskab.dk/kort-nyt/hjaelp-en-forsker-hvor-vokser-der-mistelten) *(quoted)*
-- 26 Feb 2015 · **SDU.dk**: Har du set mistelten på Fyn? *(quoted)*
+- 26 Feb 2015 · **SDU.dk**: [Har du set mistelten på Fyn?](https://www.sdu.dk/da/om-sdu/fakulteterne/naturvidenskab/nyheder-2015/2015_02_26_mistelten) *(quoted)*
 
 ### Local adaptation in common frog spawning date (PNAS, 2010)
 
@@ -408,7 +408,7 @@ My research has been covered in the press, on radio and television, and on scien
 
 [Read the paper](https://doi.org/10.1111/1365-2656.12677)
 
-- 27 Apr 2017 · **EurekAlert!**: The key to long female lives may be heterogeneity
+- 27 Apr 2017 · **EurekAlert!**: [The key to long female lives may be heterogeneity](https://www.eurekalert.org/news-releases/904316)
 - 27 Apr 2017 · **Phys.org**: [The key to long female lives may be heterogeneity](https://phys.org/news/2017-04-key-female-heterogeneity.html)
 
 ### Senescence is not inevitable (Biogerontology, 2017)
