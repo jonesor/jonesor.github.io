@@ -93,14 +93,14 @@ My research has been covered in the press, on radio and television, and on scien
 - 10 Dec 2014 · **The Diamondback**: [Univ. of Md. researchers contribute to national plant species database](https://psla.umd.edu/news/dr-maile-neel-research-contributes-national-plant-species-database) (repost on UMD site)
 - 12 Nov 2014 · **Science World Report**: Scientists Launch Massive Plant Database with Information from Species Across the Globe
 - 12 Nov 2014 · **Scientific Computing**: [Big Data Takes Root in the World of Plant Research](http://www.scientificcomputing.com/news/2014/11/big-data-takes-root-world-plant-research)
-- 12 Nov 2014 · **redOrbit**: Big Data Takes Root In The World Of Plant Research
-- 11 Nov 2014 · **DR.dk**: Forskere samler viden om alle planters liv og død
+- 12 Nov 2014 · **redOrbit**: [Big Data Takes Root In The World Of Plant Research](https://web.archive.org/web/20150127073634/http://www.redorbit.com/news/science/1113278293/plant-matrix-database-111214/) (archived copy)
+- 11 Nov 2014 · **DR.dk**: [Forskere samler viden om alle planters liv og død](https://web.archive.org/web/20141123164202/http://www.dr.dk/Nyheder/Viden/Naturvidenskab/2014/11/11125113.htm) (archived copy)
 - 11 Nov 2014 · **Phys.org**: [Plant library takes on the global weeds menace](http://phys.org/news/2014-11-library-global-weeds-menace.html)
 - 11 Nov 2014 · **(e) Science News**: 'Big Data' takes root in the world of plant research
 - 11 Nov 2014 · **Horticulture Week**: Trinity College Dublin publish plant database
 - 10 Nov 2014 · **Zee News**: New database on plants to spur global research
 - 10 Nov 2014 · **Big News Network**: [New database on plants to spur global research](http://www.bignewsnetwork.com/index.php/sid/227486171)
-- 10 Nov 2014 · **TV2 Fyn**: Forenede forskerkræfter kan gøre kål på invasive planter
+- 10 Nov 2014 · **TV2 Fyn**: [Forenede forskerkræfter kan gøre kål på invasive planter](https://web.archive.org/web/20141218053605/http://www.tv2fyn.dk/article/487520:Forenede-forskerkraefter-kan-gOere-kaal-paa-invasive-planter) (archived copy)
 - 10 Nov 2014 · **The Free Press Journal**: [New database on plants to spur global research](http://freepressjournal.in/new-database-on-plants-to-spur-global-research/)
 - 10 Nov 2014 · **TheJournal.ie**: [Do plants have any good ideas that we can steal?](http://www.thejournal.ie/plants-data-research-ideas-information-1767973-Nov2014/)
 - 10 Nov 2014 · **Irish Examiner**: [Histories of plant life to be shared in conservation bid](http://www.irishexaminer.com/ireland/histories-of-plant-life-to-be-shared-in-conservation-bid-297051.html)
@@ -123,10 +123,10 @@ My research has been covered in the press, on radio and television, and on scien
 - 18 Jan 2014 · **Fyens Stiftstidende**: [Zoologiske haver er en blandet dyrehandel](http://www.fyens.dk/article/2439203:Business-Fyn--Zoologiske-haver-er-en-blandet-dyrehandel)
 - 18 Jan 2014 · **Fyens.dk**: [Zoologiske haver er en blandet dyrehandel](http://www.fyens.dk/businessfyn/Zoologiske-haver-er-en-blandet-dyrehandel/artikel/2439203)
 - 16 Jan 2014 · **Jyllands-Posten**: [Truede dyr svigtes af zoologiske haver](http://jyllands-posten.dk/nyviden/ECE6409120/truede-dyr-svigtes-af-zoologiske-haver/)
-- 15 Jan 2014 · **redOrbit**: Zoo Collaboration Would Benefit Endangered Species, Says Study
+- 15 Jan 2014 · **redOrbit**: [Zoo Collaboration Would Benefit Endangered Species, Says Study](https://web.archive.org/web/20160321141609/http://www.redorbit.com/news/science/1113047561/zoo-collaboration-need-to-help-endangered-species-011514/) (archived copy)
 - 15 Jan 2014 · **Science Newsline**: [Scientists Warn: Conservation Work in Zoos Is Too Random](http://www.sciencenewsline.com/summary/2014011515560024.html)
 - 15 Jan 2014 · **Science Recorder**: [Zoo conservation efforts are too random, scientists say](http://sciencerecorder.com/news/zoo-conservation-efforts-are-too-random-scientists-say/)
-- 15 Jan 2014 · **TV2 Fyn**: SDU-forskere: Bevaring af truede dyr i Zoo er tilfældig
+- 15 Jan 2014 · **TV2 Fyn**: [SDU-forskere: Bevaring af truede dyr i Zoo er tilfældig](https://web.archive.org/web/20140117160136/http://www.tv2fyn.dk/article/444762:SDU-forskere--Bevaring-af-truede-dyr-i-Zoo-er-tilfaeldig) (archived copy)
 - 15 Jan 2014 · **e! Science News**: [Scientists warn: Conservation work in zoos is too random](http://esciencenews.com/articles/2014/01/15/scientists.warn.conservation.work.zoos.too.random)
 
 <details><summary>Later stories citing this work (1)</summary>
@@ -260,7 +260,7 @@ My research has been covered in the press, on radio and television, and on scien
 
 [Read the paper](https://doi.org/10.1073/pnas.1506215112)
 
-- 22 Dec 2015 · **University of Queensland**: Plant life history strategies framework (Salguero-Gómez)
+- 22 Dec 2015 · **University of Queensland**: [New framework unlocks secret life of plants, with land management to benefit](https://web.archive.org/web/20170324070343/https://www.uq.edu.au/news/node/118464) (archived copy)
 - 21 Dec 2015 · **Phys.org**: [Study explains the worldwide variation in plant life-histories](https://phys.org/news/2015-12-worldwide-variation-life-histories.pdf)
 - Dec 2015 · **Radboud University / WUR**: [Same two reasons structure plant life history variation worldwide](https://www.wur.nl/fr/news/Same-two-reasons-structure-plant-life-history-variation-worldwide-1.htm)
 - 21 Dec 2015 · **EurekAlert!**: [New framework unlocks secret life of plants, with land management to benefit](https://www.eurekalert.org/news-releases/613600)
